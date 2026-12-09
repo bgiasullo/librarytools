@@ -191,8 +191,8 @@
             </ol>
         </details>
     </div>
-
-    <div class="tool">
+	
+	<div class="tool">
 
         <details>
 
@@ -207,16 +207,16 @@
                 <li>Compares multiple annotations for each subject, finds the two most similar annotations, then selects one of them to be the final transcript</li>
             </ol>
 
-            <p>Upload your Zooniverse data as a CSV file and press 'Process CSV.' When the process is done, your cleaned data file will be downloaded as cleaned-zooniverse-data.csv.</p>
+            <p>Upload your Zooniverse data as a CSV file and press 'Process CSV.' When the process is done, your cleaned data file will be downloaded as cleaned-zooniverse-data_v2.csv.</p>
 
             <script src="https://cdn.jsdelivr.net/npm/papaparse@5.3.2/papaparse.min.js"></script>
             <script defer src="cleanZoonData_v2.js"></script>
 
-            <input type="file" id="csvfile" accept=".csv">
+            <input type="file" id="csvfile_v2" accept=".csv">
 
-            <button onclick="processCSV()">Process CSV</button>
+            <button onclick="processCSV_v2()">Process CSV</button>
 
-            <div id="statusCSV"></div>
+            <div id="statusCSV_v2"></div>
 
             <p>
                 <strong>WARNING:</strong> If opening your cleaned CSV file in Microsoft Excel, follow the steps below, otherwise symbols will not display properly and will create unwanted characters.
